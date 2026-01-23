@@ -1,0 +1,38 @@
+/* components/style/print.css */
+
+@media print {
+  /* Qari toolbar-ka, badannada, iyo theme toggle-ka */
+  .no-print, 
+  button, 
+  .fixed {
+    display: none !important;
+  }
+
+  /* Hubi in midabada background-ka ay u soo baxaan si sax ah */
+ 
+
+  /* Dejinta bogga A4 */
+  @page {
+    size: A4;
+    margin: 0; /* Waxaan margin ka dhex siinaynaa container-ka */
+  }
+
+  /* Invoice-ka oo buuxinaya warqadda */
+   .layout-content-container {
+    width: 100% !important;
+    max-width: none !important;
+    
+    /* Margin iyo Padding-ka sare hoos u dhig si uu kor u baxo */
+    margin-top: -60 !important; 
+    padding-top: 10mm !important; 
+    
+    /* padding-left: 15mm !important;
+    padding-right: 15mm !important; */
+    
+  }
+
+  /* Ka saar rounded corners iyo shadows-ka marka la print-gareynayo */
+  .rounded-lg {
+    border-radius: 0 !important;
+  }
+}
